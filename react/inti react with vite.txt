@@ -1,0 +1,13 @@
+npm create vite@latest
+cd web-pos-nit #ចូលទៅកាន់=>project
+npm install
+npm run dev
+
+
+
+# cd D:\Project_System1\api-pos-nit
+node index.js
+Server running at http://localhost:8082
+
+
+# 

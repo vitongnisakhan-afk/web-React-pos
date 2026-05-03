@@ -1,0 +1,6 @@
+Project_System1
+reacJs + (Node Express Mysql: Build api)
+* computer&phone shop#
+-user
+user Role in Project_System1
+user Permissionn Module in Project_System1
